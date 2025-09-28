@@ -1,0 +1,27 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@custom-variant",
+      "description": "Define custom variants in Tailwind CSS v4"
+    },
+    {
+      "name": "@theme",
+      "description": "Define theme tokens in Tailwind CSS v4"
+    },
+    {
+      "name": "@apply",
+      "description": "Apply Tailwind utility classes"
+    },
+    {
+      "name": "@layer",
+      "description": "Organize CSS into layers"
+    }
+  ],
+  "properties": [
+    {
+      "name": "-webkit-line-clamp",
+      "description": "Limits the contents of a block container to the specified number of lines"
+    }
+  ]
+}
